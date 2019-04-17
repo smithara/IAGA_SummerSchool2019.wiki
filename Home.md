@@ -24,6 +24,12 @@
 * Field line tracing
 * SHA
 * ...
+### Data:
+* To produce a global model from Swarm data - have a Swarm Virtual Observatory data file
+* Have the BGS Observatory annual means data file - with all baseline jumps applied
+* Have Eskdalemuir one-minute data for 2003 in day files in IAGA2002 format (K-index notebook)
+* Have Eskdalemuir K-indices in year files in local BGS format (K-index notebook)
+* Have a world map 'ones and zeros' data file for SHA demonstration
 
 ### TODO:
 * How to fetch the observatory data?
